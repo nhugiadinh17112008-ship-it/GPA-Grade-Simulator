@@ -1,0 +1,6 @@
+{
+  "name": "GPA & Grade Simulator",
+  "description": "Ứng dụng tính điểm học phần, quy đổi GPA hệ 4 chuẩn đại học Việt Nam và giả lập điểm thi cuối kỳ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
